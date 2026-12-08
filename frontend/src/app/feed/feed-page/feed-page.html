@@ -1,0 +1,41 @@
+<div class="feed-card">
+  <div class="page-header">{{ pageTitle }}</div>
+
+  @if (loading()) {
+    <div class="state-message">Loading post…</div>
+  } @else if (error() || !post()) {
+    <div class="state-message state-error">Couldn't load this post. Please try again later.</div>
+  } @else {
+    @let p = post()!;
+    <div class="post-block">
+      <div class="post-author-row">
+        <div class="avatar">{{ p.authorInitial }}</div>
+        <div class="post-author-meta">
+          <div class="author-name">{{ p.authorName }}</div>
+          <div class="post-date">{{ p.createdAt | date: 'd MMMM y HH:mm' }}</div>
+        </div>
+      </div>
+
+      @if (p.content) {
+        <p class="post-content">{{ p.content }}</p>
+      }
+
+      @if (p.imageUrl) {
+        <img class="post-image" [src]="p.imageUrl" alt="" />
+      }
+    </div>
+
+    <div class="comments-block">
+      <app-comment-input
+        [authorName]="currentUserName"
+        [authorInitial]="currentUserInitial"
+        [submitting]="submitting()"
+        (submitted)="onSubmitComment($event)"
+      />
+
+      @for (comment of p.comments; track comment.id) {
+        <app-comment-item [comment]="comment" />
+      }
+    </div>
+  }
+</div>

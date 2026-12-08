@@ -1,0 +1,16 @@
+ESLint Report
+
+File: c:\Users\HP\Downloads\PPM\interview-question-081-main\frontend\src\main.ts
+  [6, 19] Unexpected console statement. (no-console)
+
+File: c:\Users\HP\Downloads\PPM\interview-question-081-main\frontend\src\app\feed\feed-page\feed-page.spec.ts
+  [77, 68] No magic number: 2. (no-magic-numbers)
+
+File: c:\Users\HP\Downloads\PPM\interview-question-081-main\frontend\src\app\core\services\post.service.spec.ts
+  [9, 7] Variable 'service' should be initialized on declaration. (init-declarations)
+  [10, 7] Variable 'httpMock' should be initialized on declaration. (init-declarations)
+
+File: c:\Users\HP\Downloads\PPM\interview-question-081-main\frontend\src\app\core\services\comment.service.spec.ts
+  [9, 7] Variable 'service' should be initialized on declaration. (init-declarations)
+  [10, 7] Variable 'httpMock' should be initialized on declaration. (init-declarations)
+
