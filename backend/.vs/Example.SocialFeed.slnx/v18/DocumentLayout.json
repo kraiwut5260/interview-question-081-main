@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.api\\example.socialfeed.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|solutionrelative:example.socialfeed.api\\example.socialfeed.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|solutionrelative:example.socialfeed.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|solutionrelative:example.socialfeed.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.api\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|solutionrelative:example.socialfeed.api\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B66835A-BADC-54CA-2BF9-BAAC59EE22E5}|Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj|solutionrelative:example.socialfeed.api\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFD2605E-676B-A370-1548-DB32286C203C}|Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFD2605E-676B-A370-1548-DB32286C203C}|Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj|solutionrelative:example.socialfeed.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.tests\\repositories\\commentrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|solutionrelative:example.socialfeed.tests\\repositories\\commentrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.tests\\services\\commentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|solutionrelative:example.socialfeed.tests\\services\\commentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.tests\\services\\postservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43C51B03-4E0B-B0AA-E455-0A166AD37ED4}|Example.SocialFeed.Tests\\Example.SocialFeed.Tests.csproj|solutionrelative:example.socialfeed.tests\\services\\postservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E451360-D73D-8B63-5770-D0E0EA09F3A4}|Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.infrastructure\\example.socialfeed.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9E451360-D73D-8B63-5770-D0E0EA09F3A4}|Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj|solutionrelative:example.socialfeed.infrastructure\\example.socialfeed.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFD2605E-676B-A370-1548-DB32286C203C}|Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.domain\\example.socialfeed.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BFD2605E-676B-A370-1548-DB32286C203C}|Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj|solutionrelative:example.socialfeed.domain\\example.socialfeed.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03B708C8-B942-1282-369D-25CD438BC90B}|Example.SocialFeed.Application\\Example.SocialFeed.Application.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.application\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03B708C8-B942-1282-369D-25CD438BC90B}|Example.SocialFeed.Application\\Example.SocialFeed.Application.csproj|solutionrelative:example.socialfeed.application\\services\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03B708C8-B942-1282-369D-25CD438BC90B}|Example.SocialFeed.Application\\Example.SocialFeed.Application.csproj|c:\\users\\hp\\downloads\\interview-question-087-main\\backend\\example.socialfeed.application\\dtos\\postdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03B708C8-B942-1282-369D-25CD438BC90B}|Example.SocialFeed.Application\\Example.SocialFeed.Application.csproj|solutionrelative:example.socialfeed.application\\dtos\\postdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Example.SocialFeed.Api",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj",
+              "RelativeToolTip": "Example.SocialFeed.Api\\Example.SocialFeed.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T04:36:04.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Program.cs",
+              "RelativeToolTip": "Example.SocialFeed.Api\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:35:42.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommentRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Repositories\\CommentRepositoryTests.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Tests\\Repositories\\CommentRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Repositories\\CommentRepositoryTests.cs",
+              "RelativeToolTip": "Example.SocialFeed.Tests\\Repositories\\CommentRepositoryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:29:19.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\appsettings.json",
+              "RelativeToolTip": "Example.SocialFeed.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T04:03:31.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Domain\\Entities\\Comment.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Domain\\Entities\\Comment.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Domain\\Entities\\Comment.cs",
+              "RelativeToolTip": "Example.SocialFeed.Domain\\Entities\\Comment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:02:59.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Api\\Controllers\\CommentsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "Example.SocialFeed.Api\\Controllers\\CommentsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwBYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:02:18.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Controllers\\PostsController.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Api\\Controllers\\PostsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Api\\Controllers\\PostsController.cs",
+              "RelativeToolTip": "Example.SocialFeed.Api\\Controllers\\PostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:02:20.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Services\\PostServiceTests.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Tests\\Services\\PostServiceTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Services\\PostServiceTests.cs",
+              "RelativeToolTip": "Example.SocialFeed.Tests\\Services\\PostServiceTests.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:29:18.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommentServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Services\\CommentServiceTests.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Tests\\Services\\CommentServiceTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Tests\\Services\\CommentServiceTests.cs",
+              "RelativeToolTip": "Example.SocialFeed.Tests\\Services\\CommentServiceTests.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAIwGYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:29:27.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Example.SocialFeed.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj",
+              "RelativeToolTip": "Example.SocialFeed.Infrastructure\\Example.SocialFeed.Infrastructure.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T04:03:04.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Example.SocialFeed.Domain",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj",
+              "RelativeToolTip": "Example.SocialFeed.Domain\\Example.SocialFeed.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T04:02:56.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Application\\Services\\CommentService.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Application\\Services\\CommentService.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Application\\Services\\CommentService.cs",
+              "RelativeToolTip": "Example.SocialFeed.Application\\Services\\CommentService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:02:34.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PostDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Application\\DTOs\\PostDto.cs",
+              "RelativeDocumentMoniker": "Example.SocialFeed.Application\\DTOs\\PostDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\interview-question-087-main\\backend\\Example.SocialFeed.Application\\DTOs\\PostDto.cs",
+              "RelativeToolTip": "Example.SocialFeed.Application\\DTOs\\PostDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T04:02:30.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

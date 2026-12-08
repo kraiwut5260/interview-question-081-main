@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Example.SocialComment.Application/1.0.0": {
+        "dependencies": {
+          "Example.SocialComment.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Example.SocialComment.Application.dll": {}
+        }
+      },
+      "Example.SocialComment.Domain/1.0.0": {
+        "runtime": {
+          "Example.SocialComment.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Example.SocialComment.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Example.SocialComment.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

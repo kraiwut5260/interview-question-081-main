@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Example.SocialComment.Api/Example.SocialComment.Api.csproj" />
+  <Project Path="Example.SocialComment.Application/Example.SocialComment.Application.csproj" />
+  <Project Path="Example.SocialComment.Domain/Example.SocialComment.Domain.csproj" />
+  <Project Path="Example.SocialComment.Infrastructure/Example.SocialComment.Infrastructure.csproj" />
+  <Project Path="Example.SocialComment.Tests/Example.SocialComment.Tests.csproj" />
+</Solution>
